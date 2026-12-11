@@ -1,11 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://ktomari.github.io/jsmp/studyguide.html</loc>
-    <lastmod>2026-12-11T05:55:16.631Z</lastmod>
+    <loc>https://ktomari.github.io/jsmp/prelim.html</loc>
+    <lastmod>2026-12-11T05:59:58.723Z</lastmod>
   </url>
   <url>
     <loc>https://ktomari.github.io/jsmp/index.html</loc>
     <lastmod>2026-11-26T20:13:51.003Z</lastmod>
+  </url>
+  <url>
+    <loc>https://ktomari.github.io/jsmp/studyguide.html</loc>
+    <lastmod>2026-12-11T05:55:16.631Z</lastmod>
   </url>
 </urlset>
